@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offer Lead | Gestão de Google Ads de Alta Performance</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="https://i.postimg.cc/SRp3Z88Y/Offer_Lead_Brand_Copia_removebg_preview.png" type="image/png" />
+  
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Ícones -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Configuração Tailwind Customizada -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              500: '#14b8a6',
+              600: '#0d9488', // Teal/Green para botões
+              900: '#0f172a', // Dark slate para textos escuros
+            },
+            accent: {
+              blue: '#2563eb',
+              purple: '#7c3aed',
+              pink: '#db2777'
+            }
+          },
+          animation: {
+            'ticker': 'ticker 8s linear infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+          },
+          keyframes: {
+            ticker: {
+              '0%': { transform: 'translateX(0)' },
+              '100%': { transform: 'translateX(-50%)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-20px)' },
+            }
+          },
+          backgroundImage: {
+            'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+            'hero-pattern': "url('https://images.unsplash.com/photo-1557682250-33bd709cbe85?q=80&w=2029&auto=format&fit=crop')",
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Força o site a não passar do limite da tela no mobile */
+    html, body {
+      max-width: 100vw;
+      overflow-x: hidden;
+    }
+
+    body {
+      -webkit-font-smoothing: antialiased;
+      background-color: #fafafa;
+    }
+    
+    /* Efeito de vidro (Glassmorphism) */
+    .glass {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    
+    .glass-dark {
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Ocultar barra de rolagem do ticker */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Ajuste de quebra de texto para títulos */
+    .text-balance {
+      text-wrap: balance;
+    }
+  </style>
+</head>
+<body class="text-slate-800 font-sans overflow-x-hidden">
+
+  <!-- NAVBAR FLUTUANTE -->
+  <nav class="fixed w-full z-50 top-4 px-4">
+    <div class="max-w-6xl mx-auto glass rounded-full px-4 md:px-6 py-3 md:py-4 flex justify-between items-center shadow-lg shadow-slate-200/50">
+      <a href="#" class="flex items-center hover:scale-105 transition-transform duration-300 shrink-0">
+        <img src="https://i.postimg.cc/bNRcB6mX/Offer_Lead_Brand.png" alt="Offer Lead Logo" class="h-7 md:h-10 w-auto object-contain" />
+      </a>
+      <a href="https://wa.me/5511914564710" target="_blank" class="flex items-center gap-1.5 md:gap-2 bg-green-500 hover:bg-green-600 text-white px-4 md:px-6 py-2 md:py-2.5 rounded-full font-semibold text-sm md:text-base transition-all hover:scale-105 shadow-[0_0_20px_rgba(34,197,94,0.4)]">
+        <i data-lucide="message-circle" class="w-4 h-4 md:w-5 md:h-5"></i>
+        <span class="hidden sm:inline">Falar no WhatsApp</span>
+        <span class="sm:hidden">WhatsApp</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Título H1 semântico (oculto visualmente, mas lido pelo Google) -->
+  <h1 class="sr-only">Offer Lead | Gestão de Google Ads de Alta Performance</h1>
+
+  <!-- HERO SECTION (PARALLAX) -->
+  <section class="relative min-h-[90vh] flex items-center justify-center pt-32 pb-20 px-4 overflow-hidden">
+    <!-- Background Elements -->
+    <div class="absolute inset-0 bg-slate-50 -z-20"></div>
+    <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-gradient-radial from-accent-purple/20 to-transparent opacity-60 blur-3xl -z-10 translate-x-1/3 -translate-y-1/3"></div>
+    <div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-gradient-radial from-accent-blue/20 to-transparent opacity-60 blur-3xl -z-10 -translate-x-1/3 translate-y-1/3"></div>
+
+    <div class="container max-w-5xl mx-auto text-center relative z-10" data-aos="zoom-y-out" data-aos-duration="1000">
+      
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border-accent-blue/20 text-accent-blue font-semibold text-sm mb-8 animate-float shadow-sm">
+        <span class="relative flex h-3 w-3">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-blue opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-3 w-3 bg-accent-blue"></span>
+        </span>
+        Pare de depender de indicações
+      </div>
+
+      <!-- Antigo H1 convertido para H2 (mantém o mesmo visual) -->
+      <h2 class="font-display text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 mb-8 text-balance leading-[1.1]">
+        Pare de desperdiçar dinheiro com anúncios que só geram cliques… <br class="hidden lg:block"/>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent-blue via-accent-purple to-accent-pink">
+          e comece a gerar CLIENTES prontos para falar com você.
+        </span>
+      </h2>
+      
+      <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-10 text-balance leading-relaxed">
+        Gestão profissional de <strong class="text-slate-900">Google Ads na Rede de Pesquisa</strong>, focada em colocar seu negócio exatamente na frente de quem <strong class="text-slate-900">já está procurando pelo que você vende</strong> — e transformar essas buscas em leads qualificados.
+      </p>
+
+      <p class="text-md text-slate-500 max-w-2xl mx-auto mb-12">
+        Ideal para <strong class="text-slate-700">negócios locais, advogados, clínicas, infoprodutores e afiliados</strong>.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="https://wa.me/5511914564710" target="_blank" class="w-full sm:w-auto flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebd5a] text-white text-lg font-bold py-5 px-10 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-[0_10px_40px_rgba(37,211,102,0.4)]">
+          <i data-lucide="message-circle" class="w-6 h-6"></i>
+          Fale comigo agora no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER ANIMADO -->
+  <div class="w-full overflow-hidden relative z-20">
+    <div class="w-full bg-slate-900 text-white py-4 overflow-hidden border-y border-slate-800 rotate-1 scale-105">
+      <div class="flex whitespace-nowrap animate-ticker font-display font-bold text-lg tracking-wider opacity-80">
+        <div class="flex items-center gap-8 mx-4">
+          <span>🔥 GERAÇÃO DE LEADS</span>
+        <span>🚀 VENDAS PREVISÍVEIS</span>
+        <span>•</span>
+        <span>🎯 ALTA CONVERSÃO</span>
+        <span>•</span>
+        <span>📱 CLIENTES NO WHATSAPP</span>
+        <span>•</span>
+        <span>📈 GOOGLE ADS ESPECIALIZADO</span>
+        <span>•</span>
+      </div>
+      <div class="flex items-center gap-8 mx-4">
+        <span>🔥 GERAÇÃO DE LEADS</span>
+        <span>•</span>
+        <span>🚀 VENDAS PREVISÍVEIS</span>
+        <span>•</span>
+        <span>🎯 ALTA CONVERSÃO</span>
+        <span>•</span>
+        <span>📱 CLIENTES NO WHATSAPP</span>
+        <span>•</span>
+        <span>📈 GOOGLE ADS ESPECIALIZADO</span>
+        <span>•</span>
+      </div>
+      <div class="flex items-center gap-8 mx-4">
+        <span>🔥 GERAÇÃO DE LEADS</span>
+        <span>•</span>
+        <span>🚀 VENDAS PREVISÍVEIS</span>
+        <span>•</span>
+        <span>🎯 ALTA CONVERSÃO</span>
+        <span>•</span>
+        <span>📱 CLIENTES NO WHATSAPP</span>
+        <span>•</span>
+        <span>📈 GOOGLE ADS ESPECIALIZADO</span>
+        <span>•</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 1: PROBLEMA / SOLUÇÃO -->
+  <section class="py-24 px-4 bg-white relative">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div data-aos="fade-right">
+          <h2 class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 leading-tight text-balance">
+            Transforme pesquisas no Google em <span class="text-accent-blue">clientes chamando todos os dias</span>
+          </h2>
+          <p class="text-lg text-slate-600 mb-8">
+            Quando alguém pesquisa no Google, essa pessoa <strong class="text-slate-900">já está procurando uma solução agora</strong>. A estratégia que implemento posiciona o seu negócio <strong class="text-slate-900">exatamente nesse momento</strong>.
+          </p>
+          
+          <div class="space-y-4">
+            <div class="flex gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100 transition hover:shadow-md hover:-translate-y-1">
+              <div class="bg-blue-100 text-accent-blue p-3 rounded-xl h-fit">
+                <i data-lucide="mouse-pointer-click"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900">Leads realmente interessados</h4>
+                <p class="text-slate-600 text-sm">Pare de lidar com curiosos e atraia quem quer comprar.</p>
+              </div>
+            </div>
+            <div class="flex gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100 transition hover:shadow-md hover:-translate-y-1">
+              <div class="bg-green-100 text-green-600 p-3 rounded-xl h-fit">
+                <i data-lucide="smartphone"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900">WhatsApp tocando todos os dias</h4>
+                <p class="text-slate-600 text-sm">Máquina previsível de aquisição de clientes.</p>
+              </div>
+            </div>
+            <div class="flex gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100 transition hover:shadow-md hover:-translate-y-1">
+              <div class="bg-purple-100 text-accent-purple p-3 rounded-xl h-fit">
+                <i data-lucide="trending-up"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900">Topo das buscas</h4>
+                <p class="text-slate-600 text-sm">Apareça antes dos seus concorrentes com estratégia e otimização.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative" data-aos="fade-left">
+          <!-- Card de Simulação de Pesquisa -->
+          <div class="glass border border-slate-200 p-8 rounded-3xl shadow-2xl shadow-slate-200/50">
+            <div class="flex items-center gap-3 bg-white p-4 rounded-full border border-slate-200 shadow-sm mb-8">
+              <i data-lucide="search" class="text-slate-400"></i>
+              <span class="text-slate-500 font-medium">advogado trabalhista em SP |</span>
+              <div class="w-px h-5 bg-accent-blue animate-pulse"></div>
+            </div>
+            
+            <p class="font-semibold text-slate-400 text-sm mb-4">EXEMPLOS DE BUSCAS REAIS:</p>
+            <ul class="space-y-3 font-medium text-slate-700">
+              <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="text-accent-blue w-5 h-5"></i> “clínica odontológica perto de mim”</li>
+              <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="text-accent-blue w-5 h-5"></i> “comprar curso de marketing”</li>
+              <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="text-accent-blue w-5 h-5"></i> “tratamento para ansiedade”</li>
+              <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="text-accent-blue w-5 h-5"></i> “consultoria empresarial”</li>
+            </ul>
+          </div>
+          <!-- Elemento decorativo flotante -->
+          <div class="absolute -bottom-10 -left-10 bg-white p-5 rounded-2xl shadow-xl animate-float border border-slate-100 hidden md:flex items-center gap-4">
+            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600">
+              <i data-lucide="message-circle" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-slate-400 uppercase">Novo Lead</p>
+              <p class="font-bold text-slate-900">"Quero um orçamento"</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: VEJA COMO FUNCIONA -->
+  <section class="py-24 px-4 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 mb-6" data-aos="fade-up">
+        Veja como a estratégia funciona <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent-purple to-accent-pink">na prática</span>
+      </h2>
+      <p class="text-lg text-slate-600 mb-12 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+        Você verá exatamente como os anúncios aparecem no Google quando alguém pesquisa pelo seu serviço ou produto. Essa é a diferença entre <strong class="text-slate-900">anunciar certo</strong> e apenas “impulsionar”.
+      </p>
+
+      <!-- Mockup Vibrante -->
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200/50 bg-white group" data-aos="zoom-in" data-aos-delay="200">
+        <img src="https://i.postimg.cc/kX6MGwCW/Dashboard-2.png" alt="Resultados e Dashboard de Google Ads" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-700" />
+      </div>
+
+      <div class="mt-12" data-aos="fade-up">
+        <a href="https://wa.me/5511914564710" target="_blank" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold py-4 px-8 rounded-full transition-all hover:scale-105">
+          Quero ver como isso funcionaria no meu negócio
+          <i data-lucide="arrow-right" class="w-5 h-5"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: PÚBLICO ALVO -->
+  <section class="py-24 px-4 bg-white relative">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 mb-4">Ideal para você que…</h2>
+        <div class="h-1 w-20 bg-accent-blue mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/30 hover:-translate-y-2 hover:border-accent-blue/30 hover:shadow-accent-blue/10 transition-all duration-300 group" data-aos="fade-up" data-aos-delay="0">
+          <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-accent-blue mb-6 group-hover:bg-accent-blue group-hover:text-white transition-colors">
+            <i data-lucide="store" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Tem um negócio local</h3>
+          <p class="text-slate-600 leading-relaxed">e quer aparecer no Google quando alguém procura pelo seu serviço na sua região.</p>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/30 hover:-translate-y-2 hover:border-accent-purple/30 hover:shadow-accent-purple/10 transition-all duration-300 group" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center text-accent-purple mb-6 group-hover:bg-accent-purple group-hover:text-white transition-colors">
+            <i data-lucide="briefcase" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-slate-900 mb-3">É advogado ou escritório</h3>
+          <p class="text-slate-600 leading-relaxed">e quer gerar mais contatos de potenciais clientes todos os dias.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/30 hover:-translate-y-2 hover:border-pink-500/30 hover:shadow-pink-500/10 transition-all duration-300 group" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-14 h-14 bg-pink-50 rounded-2xl flex items-center justify-center text-pink-500 mb-6 group-hover:bg-pink-500 group-hover:text-white transition-colors">
+            <i data-lucide="stethoscope" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Tem clínica ou consultório</h3>
+          <p class="text-slate-600 leading-relaxed">e quer aumentar o número de pacientes agendados com previsibilidade.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/30 hover:-translate-y-2 hover:border-orange-500/30 hover:shadow-orange-500/10 transition-all duration-300 group" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center text-orange-500 mb-6 group-hover:bg-orange-500 group-hover:text-white transition-colors">
+            <i data-lucide="monitor-play" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-slate-900 mb-3">É infoprodutor ou afiliado</h3>
+          <p class="text-slate-600 leading-relaxed">e quer vender todos os dias usando tráfego qualificado de alta intenção.</p>
+        </div>
+
+        <!-- Card 5 (Destaque span 2) -->
+        <div class="bg-slate-900 p-8 rounded-3xl border border-slate-800 shadow-2xl md:col-span-2 lg:col-span-2 relative overflow-hidden group" data-aos="fade-up" data-aos-delay="400">
+          <div class="absolute top-0 right-0 w-64 h-64 bg-accent-blue/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+          <div class="relative z-10 flex flex-col md:flex-row gap-6 items-center">
+            <div class="w-16 h-16 bg-red-500/20 rounded-full flex shrink-0 items-center justify-center text-red-400">
+              <i data-lucide="alert-triangle" class="w-8 h-8"></i>
+            </div>
+            <div>
+              <h3 class="font-display text-2xl font-bold text-white mb-2">Já tentou anúncios antes e só perdeu dinheiro?</h3>
+              <p class="text-slate-300 text-lg">Isso acontece por rodar sem estratégia ou otimização profissional. Nós resolvemos isso.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: ENTREGÁVEIS -->
+  <section class="py-24 px-4 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+        <h2 class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 mb-6">
+          O que você recebe na gestão completa
+        </h2>
+        <p class="text-lg text-slate-600">
+          Quando você contrata a gestão da <strong class="text-slate-900">Offer Lead</strong>, todo o processo é estruturado para gerar clientes — não apenas cliques.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Loop de Entregáveis -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition" data-aos="fade-up" data-aos-delay="0">
+          <i data-lucide="settings" class="text-accent-blue w-8 h-8 mb-4"></i>
+          <h3 class="font-bold text-slate-900 mb-2">Configuração completa</h3>
+          <p class="text-sm text-slate-600">Estruturação da conta para garantir campanhas corretas desde o início.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition" data-aos="fade-up" data-aos-delay="50">
+          <i data-lucide="search-code" class="text-accent-blue w-8 h-8 mb-4"></i>
+          <h3 class="font-bold text-slate-900 mb-2">Palavras-chave</h3>
+          <p class="text-sm text-slate-600">Identificação das <strong class="text-slate-800">buscas exatas</strong> que seus clientes fazem.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition" data-aos="fade-up" data-aos-delay="100">
+          <i data-lucide="pen-tool" class="text-accent-blue w-8 h-8 mb-4"></i>
+          <h3 class="font-bold text-slate-900 mb-2">Criação de anúncios</h3>
+          <p class="text-sm text-slate-600">Desenvolvimento otimizado para <strong class="text-slate-800">atrair contatos reais</strong>.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition" data-aos="fade-up" data-aos-delay="150">
+          <i data-lucide="layers" class="text-accent-blue w-8 h-8 mb-4"></i>
+          <h3 class="font-bold text-slate-900 mb-2">Estrutura de conversão</h3>
+          <p class="text-sm text-slate-600">Organização para <strong class="text-slate-800">maximizar leads</strong> e reduzir desperdício.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition" data-aos="fade-up" data-aos-delay="200">
+          <i data-lucide="refresh-cw" class="text-accent-blue w-8 h-8 mb-4"></i>
+          <h3 class="font-bold text-slate-900 mb-2">Otimização semanal</h3>
+          <p class="text-sm text-slate-600">Ajustes constantes para melhorar desempenho e reduzir custos.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition" data-aos="fade-up" data-aos-delay="250">
+          <i data-lucide="line-chart" class="text-accent-blue w-8 h-8 mb-4"></i>
+          <h3 class="font-bold text-slate-900 mb-2">Relatórios claros</h3>
+          <p class="text-sm text-slate-600">Acompanhamento para entender <strong class="text-slate-800">o que gera vendas</strong>.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition" data-aos="fade-up" data-aos-delay="300">
+          <i data-lucide="layout-template" class="text-accent-blue w-8 h-8 mb-4"></i>
+          <h3 class="font-bold text-slate-900 mb-2">Landing page</h3>
+          <p class="text-sm text-slate-600">Criação de página focada em leads ou contatos no WhatsApp.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition" data-aos="fade-up" data-aos-delay="350">
+          <i data-lucide="eye" class="text-accent-blue w-8 h-8 mb-4"></i>
+          <h3 class="font-bold text-slate-900 mb-2">Acompanhamento</h3>
+          <p class="text-sm text-slate-600">Monitoramento contínuo para manter crescimento e estabilidade.</p>
+        </div>
+      </div>
+      
+      <div class="mt-16 text-center" data-aos="zoom-in">
+        <a href="https://wa.me/5511914564710" target="_blank" class="inline-flex items-center gap-3 bg-accent-blue hover:bg-blue-700 text-white text-lg font-bold py-5 px-10 rounded-full transition-all duration-300 hover:shadow-[0_10px_40px_rgba(37,99,235,0.4)] hover:-translate-y-1">
+          Quero essa estrutura rodando no meu negócio
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: BÔNUS & OFFER BOX (PARALLAX EFFECT BG) -->
+  <section class="py-24 px-4 relative bg-fixed bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?q=80&w=2029&auto=format&fit=crop');">
+    <!-- Overlay Escuro para contraste -->
+    <div class="absolute inset-0 bg-slate-900/90 backdrop-blur-sm"></div>
+    
+    <div class="max-w-4xl mx-auto relative z-10">
+      <!-- Bônus -->
+      <div class="mb-16" data-aos="fade-up">
+        <div class="flex items-center justify-center gap-2 mb-8">
+          <i data-lucide="gift" class="text-yellow-400 w-8 h-8"></i>
+          <h2 class="font-display text-3xl md:text-4xl font-extrabold text-white text-center">Bônus Exclusivos</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="glass-dark p-6 rounded-2xl">
+            <h3 class="text-yellow-400 font-bold text-xl mb-2">Diagnóstico Estratégico</h3>
+            <p class="text-slate-300 text-sm">Análise inicial para identificar <strong class="text-white">oportunidades de gerar mais clientes</strong> através das pesquisas.</p>
+          </div>
+          <div class="glass-dark p-6 rounded-2xl">
+            <h3 class="text-yellow-400 font-bold text-xl mb-2">Ajuste Pós-Lançamento</h3>
+            <p class="text-slate-300 text-sm">Otimizações iniciais focadas em acelerar os resultados e reduzir desperdício de verba.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer Box -->
+      <div class="bg-gradient-to-br from-white to-slate-100 rounded-[2rem] p-8 md:p-12 shadow-2xl relative overflow-hidden" data-aos="zoom-in">
+        <div class="absolute top-0 right-0 bg-green-500 text-white text-xs font-bold px-4 py-1 rounded-bl-xl uppercase tracking-wider">
+          Vagas Limitadas
+        </div>
+        
+        <h2 class="font-display text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Comece a gerar clientes hoje</h2>
+        <p class="text-slate-600 text-lg mb-8">Ao contratar a gestão da <strong class="text-accent-blue">Offer Lead</strong>, você recebe a estrutura completa descrita acima.</p>
+        
+        <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl mb-8 flex items-center gap-4">
+          <div class="bg-accent-blue/10 p-3 rounded-full text-accent-blue">
+            <i data-lucide="credit-card" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <p class="text-sm text-slate-500 uppercase font-bold tracking-wider">Modelo de contratação</p>
+            <p class="font-bold text-slate-900 text-lg">Setup inicial + Mensalidade de gestão</p>
+          </div>
+        </div>
+
+        <a href="https://wa.me/5511914564710" target="_blank" class="w-full flex items-center justify-center gap-3 bg-green-500 hover:bg-green-600 text-white text-xl font-extrabold py-5 px-8 rounded-2xl transition-all duration-300 hover:scale-[1.02] shadow-[0_10px_30px_rgba(34,197,94,0.3)]">
+          <i data-lucide="message-circle" class="w-6 h-6 animate-pulse-slow"></i>
+          Quero começar agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: GARANTIA -->
+  <section class="py-20 px-4 bg-white border-b border-slate-200">
+    <div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-10 items-center bg-slate-50 border border-slate-200 p-8 md:p-12 rounded-3xl" data-aos="fade-up">
+      <div class="shrink-0">
+        <div class="w-24 h-24 bg-green-100 rounded-full flex items-center justify-center relative">
+          <i data-lucide="shield-check" class="w-12 h-12 text-green-600 relative z-10"></i>
+          <div class="absolute inset-0 bg-green-400/20 rounded-full animate-ping"></div>
+        </div>
+      </div>
+      <div>
+        <h2 class="font-display text-3xl font-extrabold text-slate-900 mb-4">Teste sem risco</h2>
+        <div class="space-y-3 text-slate-600 text-lg">
+          <p>Você tem <strong class="text-slate-900">7 dias de garantia para o setup</strong>. Se decidir que não quer continuar, <strong class="text-green-600">pode cancelar sem custo</strong>.</p>
+          <p><strong class="text-slate-900">Não existe fidelidade obrigatória</strong>. Você pode cancelar a qualquer momento.</p>
+          <p class="pt-3 border-t border-slate-200 font-medium italic text-slate-800">
+            "Se eu gerar resultados, você continua. Se não fizer sentido, não fica preso a contrato."
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: SOBRE O AUTOR -->
+  <section class="py-24 px-4 bg-slate-50 border-b border-slate-200">
+    <div class="max-w-4xl mx-auto" data-aos="fade-up">
+      <div class="flex flex-col md:flex-row items-center gap-10 md:gap-16">
+        <div class="w-48 h-48 md:w-64 md:h-64 flex-shrink-0 relative group">
+          <div class="absolute inset-0 bg-gradient-to-tr from-accent-blue to-accent-purple rounded-full blur-xl opacity-40 group-hover:opacity-70 transition-opacity duration-500"></div>
+          <img src="https://i.postimg.cc/pTrqzTd1/Harlei-Cruz.jpg" alt="Harlei Cruz" class="relative w-full h-full rounded-full border-4 border-white shadow-2xl object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+        </div>
+        <div class="text-center md:text-left">
+          <span class="text-accent-blue font-bold uppercase tracking-wider text-sm mb-2 block">Fundador e Especialista</span>
+          <h2 class="font-display text-4xl font-extrabold text-slate-900 mb-6">Harlei Cruz</h2>
+          <p class="text-lg text-slate-600 leading-relaxed">
+            Especialista em Marketing de Resposta Direta e Google Ads, focado em transformar cliques em lucro real. Com vasta experiência construindo verdadeiras "máquinas de vendas" para negócios locais e infoprodutores, sabe exatamente o que uma página precisa ter para parar de ser apenas um panfleto digital inútil e começar a colocar dinheiro de verdade no seu bolso.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8: FAQ -->
+  <section class="py-24 px-4 bg-white border-b border-slate-200">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12" data-aos="fade-up">
+        <h2 class="font-display text-3xl md:text-4xl font-extrabold text-slate-900">Perguntas frequentes</h2>
+      </div>
+
+      <div class="space-y-4" data-aos="fade-up" data-aos-delay="100">
+        <!-- FAQ Item -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-lg mb-2 flex items-center gap-2">
+            <i data-lucide="help-circle" class="text-accent-blue w-5 h-5"></i>
+            Preciso investir muito em anúncios?
+          </h3>
+          <p class="text-slate-600">Não necessariamente. O investimento depende do seu nicho, concorrência e objetivo. O importante é ter uma <strong class="text-slate-800">estratégia bem estruturada para transformar investimento em clientes</strong>.</p>
+        </div>
+        
+        <!-- FAQ Item -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-lg mb-2 flex items-center gap-2">
+            <i data-lucide="help-circle" class="text-accent-blue w-5 h-5"></i>
+            Em quanto tempo começo a ter resultados?
+          </h3>
+          <p class="text-slate-600">Normalmente as campanhas começam a rodar rapidamente após a configuração. Nas primeiras semanas já é possível coletar dados e iniciar otimizações para melhorar desempenho.</p>
+        </div>
+
+        <!-- FAQ Item -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-lg mb-2 flex items-center gap-2">
+            <i data-lucide="help-circle" class="text-accent-blue w-5 h-5"></i>
+            Google Ads funciona para negócios locais?
+          </h3>
+          <p class="text-slate-600">Sim. Na verdade, <strong class="text-slate-800">é uma das melhores estratégias para negócios locais</strong>, porque permite aparecer exatamente quando alguém procura pelo seu serviço na região.</p>
+        </div>
+
+        <!-- FAQ Item -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-lg mb-2 flex items-center gap-2">
+            <i data-lucide="help-circle" class="text-accent-blue w-5 h-5"></i>
+            Já tentei anúncios antes e não funcionou. Por quê?
+          </h3>
+          <p class="text-slate-600">Na maioria das vezes isso acontece por falta de <strong class="text-slate-800">estratégia, estrutura correta e otimização contínua</strong>. Apenas “subir anúncios” não é suficiente.</p>
+        </div>
+
+        <!-- FAQ Item -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-lg mb-3 flex items-center gap-2">
+            <i data-lucide="help-circle" class="text-accent-blue w-5 h-5"></i>
+            Para quais nichos você atende?
+          </h3>
+          <p class="text-slate-600 mb-3">Atendo principalmente:</p>
+          <div class="flex flex-wrap gap-2 mb-3">
+            <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium">Negócios locais</span>
+            <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium">Advogados</span>
+            <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium">Clínicas</span>
+            <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium">Infoprodutores</span>
+            <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium">Afiliados</span>
+          </div>
+          <p class="text-slate-600">Se o seu cliente <strong class="text-slate-800">procura soluções no Google</strong>, existe grande chance de que a estratégia funcione.</p>
+        </div>
+      </div>
+      
+      <div class="mt-12 text-center" data-aos="zoom-in">
+        <a href="https://wa.me/5511914564710" target="_blank" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-black text-white font-bold py-4 px-8 rounded-full transition-all hover:scale-105 shadow-xl">
+          Colocar meu negócio no topo do Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 py-12 px-4 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <a href="#" class="flex items-center hover:scale-105 transition-transform duration-300 bg-white/95 px-4 py-2 rounded-xl">
+        <img src="https://i.postimg.cc/bNRcB6mX/Offer_Lead_Brand.png" alt="Offer Lead Logo" class="h-8 md:h-10 w-auto object-contain" />
+      </a>
+      
+      <p class="text-center md:text-left text-sm max-w-sm">
+        Gestão de tráfego pago focada em <strong class="text-white">clientes</strong>, não em cliques.
+      </p>
+
+      <a href="https://wa.me/5511914564710" target="_blank" class="flex items-center gap-2 text-green-400 hover:text-green-300 transition-colors font-bold bg-green-400/10 px-4 py-2 rounded-full">
+        <i data-lucide="message-circle" class="w-5 h-5"></i>
+        11 91456-4710
+      </a>
+    </div>
+
+    <!-- Links de Termos e Privacidade -->
+    <div class="max-w-6xl mx-auto mt-12 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+      <p>&copy; 2026 Offer Lead. Todos os direitos reservados.</p>
+      <div class="flex items-center gap-6">
+        <button onclick="openModal('modal-termos')" class="hover:text-white transition-colors">Termos de Uso</button>
+        <button onclick="openModal('modal-privacidade')" class="hover:text-white transition-colors">Políticas de Privacidade</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL TERMOS DE USO -->
+  <div id="modal-termos" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-900/80 backdrop-blur-sm p-4 opacity-0 transition-opacity duration-300">
+    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[85vh] flex flex-col shadow-2xl transform scale-95 transition-transform duration-300">
+      <div class="p-6 md:p-8 border-b border-slate-100 flex justify-between items-center shrink-0">
+        <h2 class="font-display font-bold text-2xl text-slate-900">Termos de Uso</h2>
+        <button onclick="closeModal('modal-termos')" class="text-slate-400 hover:text-slate-800 transition-colors bg-slate-100 hover:bg-slate-200 p-2 rounded-full">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6 md:p-8 overflow-y-auto text-slate-600 text-sm leading-relaxed space-y-4">
+        <h3 class="font-bold text-slate-800 text-base">1. Termos</h3>
+        <p>Ao acessar o site da Offer Lead, você concorda em cumprir estes termos de serviço, todas as leis e regulamentos aplicáveis e concorda que é responsável pelo cumprimento de todas as leis locais aplicáveis. Se você não concordar com algum desses termos, está proibido de usar ou acessar este site.</p>
+        
+        <h3 class="font-bold text-slate-800 text-base">2. Uso de Licença</h3>
+        <p>É concedida permissão para baixar temporariamente uma cópia dos materiais (informações ou software) no site Offer Lead, apenas para visualização transitória pessoal e não comercial. Esta é a concessão de uma licença, não uma transferência de título e, sob esta licença, você não pode: modificar ou copiar os materiais; usá-los para qualquer finalidade comercial ou para exibição pública; tentar descompilar ou fazer engenharia reversa de qualquer software contido no site.</p>
+        
+        <h3 class="font-bold text-slate-800 text-base">3. Isenção de Responsabilidade</h3>
+        <p>Os materiais no site da Offer Lead são fornecidos 'como estão'. A Offer Lead não oferece garantias, expressas ou implícitas, e, por este meio, isenta e nega todas as outras garantias, incluindo, sem limitação, garantias implícitas ou condições de comercialização, adequação a um fim específico ou não violação de propriedade intelectual. A Offer Lead não garante resultados de vendas diretas, sendo responsável pela estruturação e otimização de tráfego, enquanto a conversão final depende do atendimento do cliente.</p>
+        
+        <h3 class="font-bold text-slate-800 text-base">4. Limitações</h3>
+        <p>Em nenhum caso a Offer Lead ou seus fornecedores serão responsáveis por quaisquer danos (incluindo, sem limitação, danos por perda de dados ou lucro ou devido a interrupção dos negócios) decorrentes do uso ou da incapacidade de usar os materiais em Offer Lead.</p>
+        
+        <h3 class="font-bold text-slate-800 text-base">5. Precisão dos Materiais</h3>
+        <p>Os materiais exibidos no site da Offer Lead podem incluir erros técnicos, tipográficos ou fotográficos. Offer Lead não garante que qualquer material em seu site seja preciso, completo ou atual. Offer Lead pode fazer alterações nos materiais contidos em seu site a qualquer momento, sem aviso prévio.</p>
+      </div>
+      <div class="p-6 border-t border-slate-100 shrink-0 text-right">
+        <button onclick="closeModal('modal-termos')" class="bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 px-8 rounded-xl transition-colors">Entendi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL POLÍTICAS DE PRIVACIDADE -->
+  <div id="modal-privacidade" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-900/80 backdrop-blur-sm p-4 opacity-0 transition-opacity duration-300">
+    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[85vh] flex flex-col shadow-2xl transform scale-95 transition-transform duration-300">
+      <div class="p-6 md:p-8 border-b border-slate-100 flex justify-between items-center shrink-0">
+        <h2 class="font-display font-bold text-2xl text-slate-900">Políticas de Privacidade</h2>
+        <button onclick="closeModal('modal-privacidade')" class="text-slate-400 hover:text-slate-800 transition-colors bg-slate-100 hover:bg-slate-200 p-2 rounded-full">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6 md:p-8 overflow-y-auto text-slate-600 text-sm leading-relaxed space-y-4">
+        <p>A sua privacidade é importante para nós. É política da Offer Lead respeitar a sua privacidade em relação a qualquer informação sua que possamos coletar no site Offer Lead, e outros sites que possuímos e operamos, em conformidade com a Lei Geral de Proteção de Dados (LGPD).</p>
+        
+        <h3 class="font-bold text-slate-800 text-base">1. Informações que coletamos</h3>
+        <p>Solicitamos informações pessoais, como nome e telefone (via WhatsApp), apenas quando realmente precisamos delas para lhe fornecer um serviço (como responder ao seu contato ou iniciar uma consultoria). Fazemo-lo por meios justos e legais, com o seu conhecimento e consentimento.</p>
+        
+        <h3 class="font-bold text-slate-800 text-base">2. Como usamos os dados e Cookies</h3>
+        <p>Utilizamos cookies e tecnologias semelhantes (como a Tag do Google e o Pixel) para analisar o tráfego do site, otimizar campanhas de anúncios e oferecer uma experiência personalizada. Apenas retemos as informações coletadas pelo tempo necessário para fornecer o serviço solicitado. Quando armazenamos dados, os protegemos dentro de meios comercialmente aceitáveis para evitar perdas e roubos, bem como acesso, divulgação, cópia, uso ou modificação não autorizados.</p>
+        
+        <h3 class="font-bold text-slate-800 text-base">3. Compartilhamento de informações</h3>
+        <p>Não compartilhamos informações de identificação pessoal publicamente ou com terceiros, exceto quando exigido por lei ou quando necessário com parceiros de plataformas de publicidade (como Google e Meta) estritamente para os fins de otimização de campanhas, os quais também estão sujeitos a rigorosas políticas de privacidade.</p>
+        
+        <h3 class="font-bold text-slate-800 text-base">4. Seus Direitos</h3>
+        <p>Você é livre para recusar a nossa solicitação de informações pessoais, entendendo que talvez não possamos fornecer alguns dos serviços desejados. A qualquer momento, você pode solicitar a exclusão de seus contatos de nossa base de dados chamando-nos no nosso número de WhatsApp oficial disponível nesta página.</p>
+        
+        <p class="mt-4 font-medium italic">O uso continuado de nosso site será considerado como aceitação de nossas práticas em torno de privacidade e informações pessoais. Esta política é efetiva a partir do momento de seu acesso ao site.</p>
+      </div>
+      <div class="p-6 border-t border-slate-100 shrink-0 text-right">
+        <button onclick="closeModal('modal-privacidade')" class="bg-accent-blue hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl transition-colors">Concordo</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTÃO WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/5511914564710" target="_blank" aria-label="Falar no WhatsApp" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-[0_4px_20px_0_rgba(37,211,102,0.4)] hover:bg-[#1ebd5a] hover:scale-110 hover:-translate-y-1 transition-all duration-300 flex items-center justify-center group">
+    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+    </svg>
+    <span class="absolute inline-flex h-full w-full rounded-full bg-[#25D366] opacity-0 group-hover:animate-ping -z-10"></span>
+  </a>
+
+  <!-- Inicialização Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Inicializar ícones
+    lucide.createIcons();
+    
+    // Inicializar animações on scroll
+    AOS.init({
+      once: true, // Anima apenas uma vez ao rolar
+      offset: 50, // Começa a animação 50px antes do elemento
+    });
+
+    // Funções dos Modais
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      const modalContent = modal.querySelector('div');
+      
+      // Mostrar o container
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      
+      // Travar o scroll da página ao fundo
+      document.body.style.overflow = 'hidden';
+      
+      // Pequeno atraso para permitir que a transição CSS funcione
+      setTimeout(() => {
+        modal.classList.remove('opacity-0');
+        modalContent.classList.remove('scale-95');
+      }, 10);
+    }
+
+    function closeModal(modalId) {
+      const modal = document.getElementById(modalId);
+      const modalContent = modal.querySelector('div');
+      
+      // Iniciar animação de saída
+      modal.classList.add('opacity-0');
+      modalContent.classList.add('scale-95');
+      
+      // Liberar o scroll da página ao fundo
+      document.body.style.overflow = 'auto';
+      
+      // Ocultar após o fim da animação (300ms)
+      setTimeout(() => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }, 300);
+    }
+
+    // Fechar modal ao clicar fora da caixa branca (no fundo escuro)
+    window.addEventListener('click', (e) => {
+      if (e.target.id === 'modal-termos') closeModal('modal-termos');
+      if (e.target.id === 'modal-privacidade') closeModal('modal-privacidade');
+    });
+
+    // Adicionar mensagem padrão em todos os links de WhatsApp automaticamente
+    document.addEventListener("DOMContentLoaded", () => {
+      const mensagemWhatsApp = "Olá, Harlei! Vim pela página da Offer Lead e gostaria de saber como funciona a gestão de Google Ads para o meu negócio.";
+      const linkBase = "https://wa.me/5511914564710";
+      const linkComTexto = `${linkBase}?text=${encodeURIComponent(mensagemWhatsApp)}`;
+      
+      const linksDeWhatsapp = document.querySelectorAll(`a[href^="${linkBase}"]`);
+      linksDeWhatsapp.forEach(link => {
+        link.href = linkComTexto;
+      });
+    });
+  </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"f13e74f92c9f4627b3c5e489e280b40c","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
